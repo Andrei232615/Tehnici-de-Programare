@@ -1,0 +1,8 @@
+[
+  {"adresa": "192.168.1.10", "port": 22, "serviciu": "ssh"},
+  {"adresa": "192.168.1.11", "port": 80, "serviciu": "http"},
+  {"adresa": "192.168.1.12", "port": 8080, "serviciu": "http"},
+  {"adresa": "192.168.1.13", "port": 3306, "serviciu": "mysql"},
+  {"adresa": "192.168.1.14", "port": 5000},
+  {"adresa": "192.168.1.15", "port": "abc", "serviciu": "ftp"}
+]
